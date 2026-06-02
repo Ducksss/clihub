@@ -5132,5 +5132,58 @@
       "github_stars_url": "https://api.github.com/repos/shlomif/fortune-mod",
       "github_issues_url": "https://github.com/shlomif/fortune-mod/issues"
     }
+  },
+  {
+    "name": "codex-profile",
+    "version": "0.2.0",
+    "description": "Switch Codex CLI/Desktop accounts with isolated CODEX_HOME profiles.",
+    "author": "Ducksss",
+    "homepage": "https://github.com/Ducksss/codex-profiles#readme",
+    "repository": "https://github.com/Ducksss/codex-profiles",
+    "license": "MIT",
+    "categories": [
+      "dev-tools",
+      "shell"
+    ],
+    "tags": [
+      "codex",
+      "openai",
+      "profiles",
+      "auth",
+      "cli",
+      "bash"
+    ],
+    "install": {
+      "method": "npm",
+      "package": "codex-profile",
+      "binary_name": "codex-profile"
+    },
+    "permissions": [
+      "local-read",
+      "local-write",
+      "network"
+    ],
+    "agent_hints": {
+      "when_to_use": "Use when switching Codex CLI or Codex Desktop between work, personal, education, or client accounts without copying auth.json or sharing local Codex state.",
+      "example_usage": [
+        "codex-profile doctor",
+        "codex-profile login work",
+        "codex-profile cli work exec \"review this repo\"",
+        "codex-profile app personal"
+      ],
+      "input_formats": [
+        "text"
+      ],
+      "output_formats": [
+        "text",
+        "json"
+      ]
+    },
+    "verified": false,
+    "source": {
+      "github": "https://github.com/Ducksss/codex-profiles",
+      "github_stars_url": "https://api.github.com/repos/Ducksss/codex-profiles",
+      "github_issues_url": "https://github.com/Ducksss/codex-profiles/issues"
+    }
   }
 ]
